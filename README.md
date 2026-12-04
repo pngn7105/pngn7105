@@ -9,7 +9,7 @@ var speaks = ["English", "Deutsch"]
 
 var langs = ["Swift", "Python (my school made me)" ]
 
-var langsToLearn = ["C#", "C++ ]
+var langsToLearn = ["C#", "C++" ]
 }
 ```
 <!---
