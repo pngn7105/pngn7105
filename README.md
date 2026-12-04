@@ -1,10 +1,11 @@
 ```swift
 class pngn7105 {
-let username = "pngn7105"
 var name = "Hailey"
 let gender = "Female"
 var pronouns = "she/her"
 let isTrans = true
+
+var speaks = ["English", "Deutsch"]
 
 var langs = ["Swift", "Python (my school made me)" ]
 
