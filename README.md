@@ -6,11 +6,9 @@ let gender = "Female"
 var pronouns = "she/her"
 let isTrans = true
 
-var langsLearning = [
-"Swift", "Python (my school made me)" ]
+var langs = ["Swift", "Python (my school made me)" ]
 
-var wantsToLearn = [
-"C#" ]
+var langsToLearn = ["C#", "C++ ]
 }
 ```
 <!---
