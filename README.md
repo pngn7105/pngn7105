@@ -7,7 +7,7 @@ let isTrans = true
 
 var speaks = ["English", "Deutsch"]
 
-var langs = ["Swift", "Python (my school made me)"]
+var langs = ["Swift", "Java (some)", "Python"]
 
 var langsToLearn = ["C#", "C++" ]
 }
